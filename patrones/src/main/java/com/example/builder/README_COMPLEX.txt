@@ -1,0 +1,1 @@
+Este ejemplo complejo del patrón Builder muestra cómo construir una casa con diferentes características usando el patrón Builder. Puedes personalizar el número de habitaciones, si tiene garaje, piscina y el color.
